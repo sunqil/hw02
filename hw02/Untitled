@@ -1,0 +1,4 @@
+配置 API Key：
+
+PowerShell:
+$env:DEEPSEEK_API_KEY="sk-2ce6d9f49b2d4e3cbf33ff5a7bbea0be"
